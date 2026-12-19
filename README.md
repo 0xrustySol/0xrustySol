@@ -1,4 +1,15 @@
+### Senior AI Software Engineer — Backend · Cloud · Data · AI Platforms
 
+I design, architect, build, and ship production-grade **AI systems and software platforms** across **Rust, Go, TypeScript, Python, Java, and C#** — specializing in LLM applications, RAG architectures, AI agent orchestration, model-serving infrastructure, multi-tenant APIs, real-time data pipelines, and scalable cloud-native systems.
+
+I focus on building **reliable, secure, high-performance AI solutions** with strong foundations in software architecture, concurrency, distributed systems, and production engineering. I believe great AI engineering goes beyond prototypes — every project should be tested, observable, scalable, and production-ready.
+
+- 🔭 Currently focused on **AI engineering & platform development** — LLM integration, RAG pipelines, MCP servers, agentic workflows, model-serving gateways, and secure cloud infrastructure.
+- 🧠 Passionate about **applied AI, intelligent automation, distributed systems, and scalable software architecture**.
+- 🧪 Engineering with a quality-first mindset — automated testing, CI/CD, reliability, and maintainable code from day one.
+- ☁️ Experienced in building cloud-native platforms, backend services, and end-to-end AI infrastructure.
+- 📫 Open to **Senior AI Software Engineer · Senior Backend Engineer · AI Platform Engineer · Staff Software Engineer** opportunities — best reached through GitHub.
+---
 ## 🧰 Tech Stack
 
 **Backend & Systems**
